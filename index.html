@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Nuestro Espacio ❤️</title>
+
+<style>
+body {
+  margin: 0;
+  background-color: #0f0f0f;
+  color: white;
+  font-family: Georgia, serif;
+  text-align: center;
+}
+
+h1 {
+  font-size: 45px;
+  margin-top: 40px;
+}
+
+section {
+  margin: 60px 20px;
+}
+
+img {
+  width: 70%;
+  border-radius: 20px;
+  margin: 20px;
+  box-shadow: 0px 0px 20px rgba(255,255,255,0.1);
+}
+
+.timeline {
+  border-left: 2px solid white;
+  width: 60%;
+  margin: auto;
+  text-align: left;
+  padding-left: 20px;
+}
+
+.evento {
+  margin-bottom: 30px;
+}
+
+button {
+  padding: 10px 20px;
+  background: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<script>
+var contraseña = prompt("Ingresa nuestra contraseña ❤️");
+
+if (contraseña !== "nuestrosecreto") {
+  document.body.innerHTML = "<h1>Acceso Denegado</h1>";
+}
+</script>
+
+<h1>Nuestro Diario ❤️</h1>
+
+<section>
+<h2>⏳ Nuestro Tiempo Juntos</h2>
+<p id="contador"></p>
+</section>
+
+<section>
+<h2>📸 Recuerdos</h2>
+<img src="https://via.placeholder.com/800x500">
+<img src="https://via.placeholder.com/800x500">
+</section>
+
+<section>
+<h2>🕰 Nuestra Historia</h2>
+<div class="timeline">
+  <div class="evento">
+    <h3>💫 Primer encuentro</h3>
+    <p>El día que todo comenzó...</p>
+  </div>
+
+  <div class="evento">
+    <h3>🌊 Primer viaje</h3>
+    <p>Nuestro momento especial.</p>
+  </div>
+</div>
+</section>
+
+<section>
+<h2>🗺 Lugares Especiales</h2>
+<iframe 
+width="600" 
+height="450" 
+style="border:0; border-radius:20px;" 
+loading="lazy" 
+allowfullscreen 
+src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.992998240416!2d-74.07209268474861!3d4.710988996577768!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f99c8e7e8b5f1%3A0x5d2c0b0d33f5e9f!2sBogot%C3%A1!5e0!3m2!1ses!2sco!4v1616588373245">
+</iframe>
+</section>
+
+<section>
+<h2>🎵 Nuestra Canción</h2>
+<button onclick="document.getElementById('musica').play()">Reproducir ❤️</button>
+<audio id="musica" loop>
+  <source src="TUMUSICA.mp3" type="audio/mpeg">
+</audio>
+</section>
+
+<script>
+var fechaInicio = new Date("2023-06-15");
+var hoy = new Date();
+var diferencia = hoy - fechaInicio;
+var dias = Math.floor(diferencia / (1000 * 60 * 60 * 24));
+
+document.getElementById("contador").innerHTML =
+"Han pasado " + dias + " días juntos ❤️";
+</script>
+
+</body>
+</html>
